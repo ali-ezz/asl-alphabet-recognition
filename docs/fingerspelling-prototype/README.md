@@ -1,3 +1,6 @@
+> Prototype notes by a team member. The root `app.py` does not use these files, and this prototype was not run during the cleanup.
+> The entry file here is `improved_app.py` (the notes below call it `app.py`).
+
 This README is designed specifically for the modular, improved version of your ASL project. It explains the new features, the file structure, and how they work together to create a professional fingerspelling tool.
 
 ASL Fingerspelling Pro 🤟
@@ -30,8 +33,8 @@ Clone the updated repository:
 
 Bash
 
-git clone https://github.com/ali-ezz/ASL_CLASS_THINKERS.git
-cd ASL_CLASS_THINKERS
+git clone https://github.com/ali-ezz/asl-alphabet-recognition.git
+cd asl-alphabet-recognition/docs/fingerspelling-prototype
 Install the required dependencies:
 
 Bash
@@ -41,7 +44,7 @@ Run the application:
 
 Bash
 
-streamlit run app.py
+streamlit run improved_app.py
 📖 How to Use
 Launch the App: Open the Streamlit URL in your browser.
 
@@ -62,3 +65,25 @@ Ahmed Abo Bakr
 
 Note: This version focuses exclusively on static hand gestures (Alphabet). For dynamic signs (motion-based), please refer to the legacy branch.
 
+## Original requirements list
+
+```text
+# Web Interface & Streaming
+streamlit>=1.30.0
+streamlit-webrtc>=0.47.0
+av>=10.0.0
+
+# Computer Vision & Hand Tracking
+mediapipe>=0.10.0
+opencv-python>=4.8.0.0
+numpy>=1.24.0
+
+# Machine Learning & Models
+tensorflow-cpu>=2.15.0  # Use tensorflow-cpu for better compatibility on cloud hosting
+huggingface_hub>=0.19.0
+ultralytics>=8.0.0      # Required for the YOLOv8 hand detector fallback
+
+# Data Handling & Utilities
+pandas>=2.0.0
+asyncio
+```
